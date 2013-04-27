@@ -1,6 +1,6 @@
 
 
-# FAQ
+## FAQ
 
 **Multistatement transactions** - the idiom for dealing with this is to use xdmp:invoke, check out this [thread](https://github.com/xquery/rxq/issues/11)
 

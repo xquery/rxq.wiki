@@ -1,1 +1,1 @@
-->[Wiki Home](https://github.com/xquery/rxq/wiki)<-
+                            [Wiki Home](https://github.com/xquery/rxq/wiki)

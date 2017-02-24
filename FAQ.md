@@ -12,4 +12,4 @@ my goals for RXQ are;
 
 **Update Queries** - when mutating data, you may need to put in `declare option xdmp:update "true";` into rxq.xqy to ensure ML is identifying update queries properly. Still deciding on how best to manage this generically.
 
-**Using with other technologies** - RXQ is not designed to be a full blown framework (like MarkLogic REST Client, Roxy, slush, etc) ... it should be possible to integrate with those other technologies either by deploying RXQ on a different server/port or build out integration where RXQ takes over routing.
+**Usage with MarkLogic REST client api ** - As MarkLogic REST client api constrains control over URI space, the only way to work with RXQ is to deploy it on a different server from MarkLogic REST client server. RXQ does not generate a native rewriter and uses the older xquery REST rewriter that bundles with MarkLogic.

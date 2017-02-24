@@ -1,8 +1,10 @@
-**Goals** - RXQ was originally developed (in a weekend), to see if ML6 had enough XQuery 3.0 to provide a rough implementation of RESTXQ. More importantly, I developed it to see how annotations 'play out' in real world development. As time moves on RXQ experimental investigations should be constrained to exp. branches and a release branch representing an optimal subset of RESTXQ specification should be provided. Here is a brief list of aspirational goals for RXQ;
+**Goals** - RXQ was originally developed (in a weekend), to see if ML6 had enough XQuery 3.0 to provide a rough implementation of RESTXQ. More importantly, I developed it to see how annotations 'play out' in real world development. 
+
+my goals for RXQ are;
 
 * provide optimal quality subset of the RESTXQ spec
 * be fast, small and simple in design
-
+* be easy to understand
 
 **RXQ Tests** - RXQ ships with tests which are run by Rob Whitby's excellent [XRAY](https://github.com/robwhitby/xray). To setup these tests, you need to create an RXQ http server (with rxq url and error rewriters) with the example-simple application.  
 

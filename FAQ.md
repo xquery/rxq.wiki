@@ -9,3 +9,5 @@
 **Multistatement transactions** - the idiom for dealing with this is to use xdmp:invoke, check out this [thread](https://github.com/xquery/rxq/issues/11)
 
 **Update Queries** - when mutating data, you may need to put in `declare option xdmp:update "true";` into rxq.xqy to ensure ML is identifying update queries properly. Still deciding on how best to manage this generically.
+
+**Using with other technologies** - RXQ is not designed to be a full blown framework (like MarkLogic REST Client, Roxy, slush, etc) ... it should be possible to integrate with those other technologies either by deploying RXQ on a different server/port or build out integration where RXQ takes over routing.
